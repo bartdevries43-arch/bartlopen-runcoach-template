@@ -1,10 +1,10 @@
 /* Eenvoudige offline-cache voor Run Coach. Verhoog CACHE bij elke update. */
-const CACHE = "bartlopen-runcoach-template-interval-uitleg-1-p2-u2-m2-bugfix-schuifmelding-opslag-aftel-koppen-rec-smal-datum-wk-kop-tr-d6";
+const CACHE = "bartlopen-runcoach-template-interval-uitleg-1-p2-u2-m2-bugfix-schuifmelding-opslag-aftel-koppen-rec-smal-datum-wk-kop-tr-d6-ct";
 const ASSETS = [
   "./",
   "./index.html",
-  "./styles.css?v=d6", "./decor.svg",
-  "./app.js?v=5-c2-c3-p2-u2-m2-bugfix-schuifmelding-opslag-aftel-koppen-rec-smal-datum-wk-kop-tr",
+  "./styles.css?v=d6-ct", "./decor.svg",
+  "./app.js?v=5-c2-c3-p2-u2-m2-bugfix-schuifmelding-opslag-aftel-koppen-rec-smal-datum-wk-kop-tr-ct",
   "./coach.jpg",
   "./coach-logo.png",
   "./bartlopen-runcoach.png",
